@@ -1,5 +1,35 @@
 [
   {
+    "video_id": "x5Y2SBJM8nk",
+    "channel": "Matthew Berman",
+    "title": "How to convert browser flows to reusable CLI scripts",
+    "published": "2026-12-03",
+    "thumbnail": "https://i.ytimg.com/vi/x5Y2SBJM8nk/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)x5Y2SBJM8nk",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Matthew Berman",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "rQktQuQajV0",
+    "channel": "Two Minute Papers",
+    "title": "Claude’s New Discovery Is Not What You Think",
+    "published": "2026-12-03",
+    "thumbnail": "https://i.ytimg.com/vi/rQktQuQajV0/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)rQktQuQajV0",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "qDpU-JsDfz4",
     "channel": "Two Minute Papers",
     "title": "DeepMind Just Showed Us What AI Was Made For",
@@ -9,6 +39,21 @@
     "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
     "sentiment": "Analytical",
     "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "_uakNjlJ718",
+    "channel": "Fireship",
+    "title": "Did AI just crack the 49 year old math that secures the internet?",
+    "published": "2026-12-02",
+    "thumbnail": "https://i.ytimg.com/vi/_uakNjlJ718/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)_uakNjlJ718",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Fireship",
     "topics": [
       "AI",
       "Tech"
