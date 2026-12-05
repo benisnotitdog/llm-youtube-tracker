@@ -1,5 +1,20 @@
 [
   {
+    "video_id": "jB7dhzsucMs",
+    "channel": "Fireship",
+    "title": "I tried Amazon's new open-weight model... can it beat China?",
+    "published": "2026-12-04",
+    "thumbnail": "https://i.ytimg.com/vi/jB7dhzsucMs/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)jB7dhzsucMs",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Fireship",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "x5Y2SBJM8nk",
     "channel": "Matthew Berman",
     "title": "How to convert browser flows to reusable CLI scripts",
