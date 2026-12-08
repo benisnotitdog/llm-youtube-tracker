@@ -1,5 +1,35 @@
 [
   {
+    "video_id": "S402tNrNeg4",
+    "channel": "AI Explained",
+    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+    "published": "2026-12-07",
+    "thumbnail": "https://i.ytimg.com/vi/S402tNrNeg4/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)S402tNrNeg4",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "AI Explained",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "ICptdNWO4S0",
+    "channel": "Fireship",
+    "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+    "published": "2026-12-07",
+    "thumbnail": "https://i.ytimg.com/vi/ICptdNWO4S0/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)ICptdNWO4S0",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Fireship",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "jB7dhzsucMs",
     "channel": "Fireship",
     "title": "I tried Amazon's new open-weight model... can it beat China?",
