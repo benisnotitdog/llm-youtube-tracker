@@ -1,5 +1,35 @@
 [
   {
+    "video_id": "BsfkD3cw1fU",
+    "channel": "Two Minute Papers",
+    "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+    "published": "2026-12-10",
+    "thumbnail": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)BsfkD3cw1fU",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "UiZvk0CbId4",
+    "channel": "Fireship",
+    "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+    "published": "2026-12-09",
+    "thumbnail": "https://i.ytimg.com/vi/UiZvk0CbId4/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)UiZvk0CbId4",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Fireship",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "73ksqOWDs8I",
     "channel": "Matthew Berman",
     "title": "How agents use WebMCP",
