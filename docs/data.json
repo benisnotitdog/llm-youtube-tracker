@@ -1,5 +1,20 @@
 [
   {
+    "video_id": "OvlxQGTuwow",
+    "channel": "Two Minute Papers",
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "published": "2026-12-15",
+    "thumbnail": "https://i.ytimg.com/vi/OvlxQGTuwow/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)OvlxQGTuwow",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "pcAHBLaR3jY",
     "channel": "Two Minute Papers",
     "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
@@ -9,6 +24,36 @@
     "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
     "sentiment": "Analytical",
     "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "RvexOFxvFQo",
+    "channel": "Matthew Berman",
+    "title": "CSS Wrapped 2026: Scroll-triggered animations",
+    "published": "2026-12-14",
+    "thumbnail": "https://i.ytimg.com/vi/RvexOFxvFQo/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)RvexOFxvFQo",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Matthew Berman",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "kQf7sUyjQ_o",
+    "channel": "Fireship",
+    "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+    "published": "2026-12-14",
+    "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)kQf7sUyjQ_o",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Fireship",
     "topics": [
       "AI",
       "Tech"
