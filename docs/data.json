@@ -1,5 +1,35 @@
 [
   {
+    "video_id": "K9B2QLFhFDE",
+    "channel": "Matthew Berman",
+    "title": "CSS Wrapped 2026 : Responsively-sized iframes",
+    "published": "2026-12-21",
+    "thumbnail": "https://i.ytimg.com/vi/K9B2QLFhFDE/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)K9B2QLFhFDE",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Matthew Berman",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "04MpTEsSTHE",
+    "channel": "Fireship",
+    "title": "Did Anthropic just kill Rust?",
+    "published": "2026-12-21",
+    "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)04MpTEsSTHE",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Fireship",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "eMyPaU94KOM",
     "channel": "Matthew Berman",
     "title": "What's New: Chrome DevTools: October - December 2026",
