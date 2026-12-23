@@ -1,5 +1,50 @@
 [
   {
+    "video_id": "hbH2UNP5sVM",
+    "channel": "Matthew Berman",
+    "title": "Chrome DevTools: Agent context comments",
+    "published": "2026-12-22",
+    "thumbnail": "https://i.ytimg.com/vi/hbH2UNP5sVM/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)hbH2UNP5sVM",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Matthew Berman",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "DUvM458rSL4",
+    "channel": "Two Minute Papers",
+    "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+    "published": "2026-12-22",
+    "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)DUvM458rSL4",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "aPqG5OIbiJo",
+    "channel": "Fireship",
+    "title": "Anthropic's best model now comes with a very long naughty list...",
+    "published": "2026-12-22",
+    "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)aPqG5OIbiJo",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Fireship",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "K9B2QLFhFDE",
     "channel": "Matthew Berman",
     "title": "CSS Wrapped 2026 : Responsively-sized iframes",
