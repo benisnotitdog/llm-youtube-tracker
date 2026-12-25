@@ -1,5 +1,35 @@
 [
   {
+    "video_id": "0m_ksWy_J9c",
+    "channel": "Two Minute Papers",
+    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+    "published": "2026-12-24",
+    "thumbnail": "https://i.ytimg.com/vi/0m_ksWy_J9c/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)0m_ksWy_J9c",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
+    "video_id": "sv32lXG0BRQ",
+    "channel": "Two Minute Papers",
+    "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+    "published": "2026-12-24",
+    "thumbnail": "https://i.ytimg.com/vi/sv32lXG0BRQ/mqdefault.jpg",
+    "url": "[https://www.youtube.com/watch?v=](https://www.youtube.com/watch?v=)sv32lXG0BRQ",
+    "summary": "分析暫時不可用，請檢查 OpenRouter 配額或網路連線。",
+    "sentiment": "Analytical",
+    "speaker": "Two Minute Papers",
+    "topics": [
+      "AI",
+      "Tech"
+    ]
+  },
+  {
     "video_id": "hbH2UNP5sVM",
     "channel": "Matthew Berman",
     "title": "Chrome DevTools: Agent context comments",
